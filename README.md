@@ -8,6 +8,16 @@ photos into PDFs.
 Everything runs on your own computer. No account, no internet connection and no
 installation is needed, and your files are never uploaded anywhere.
 
+## Disclaimer
+
+Most of this code was written with the help of **Claude Opus 5.5**, an AI model
+made by [Anthropic](https://www.anthropic.com/). It has been tested, but it may
+still contain bugs.
+
+**Use at your own risk.** Always keep a copy of your original files, and check
+the output before you rely on it, especially for important documents. The software
+is provided "as is", without any warranty (see sections 15–16 of the [LICENSE](LICENSE)).
+
 ## Download and run
 
 1. Go to the [Releases](../../releases) page and download `FileCompressor.exe`.
