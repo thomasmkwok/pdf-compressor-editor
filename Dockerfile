@@ -1,6 +1,6 @@
 # Development/test environment for compressor.py (the Windows exe does not need Docker).
-#   docker build -t file-compress-dev .
-#   docker run --rm -v "%cd%:/data" file-compress-dev /data/in.pdf /data/out.pdf 500000
+#   docker build -t pdf-compressor-dev .
+#   docker run --rm -v "%cd%:/data" pdf-compressor-dev /data/in.pdf /data/out.pdf 500000
 FROM python:3.12-slim
 
 WORKDIR /app

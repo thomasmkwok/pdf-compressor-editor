@@ -16,7 +16,7 @@ try:  # HEIC/HEIF support (iPhone photos) is optional
 except ImportError:
     pass
 
-APP = "PDF & Image Compressor"
+APP = "PDF Compressor & Editor"
 EXTS = ("*.jpg *.jpeg *.jpe *.jfif *.png *.tif *.tiff *.bmp *.dib *.gif *.webp *.heic *.heif "
         "*.avif *.jp2 *.j2k *.ico *.tga *.ppm *.pgm *.pbm *.pcx *.psd")
 FILETYPES = [("Images", EXTS), ("All files", "*.*")]

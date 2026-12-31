@@ -7,7 +7,7 @@ from tkinter import filedialog, messagebox, simpledialog, ttk
 
 from compressor import detect_type
 
-APP = "PDF & Image Compressor"
+APP = "PDF Compressor & Editor"
 THUMB_H = 72      # thumbnail height in the page list
 PREVIEW_H = 460   # preview height
 FILETYPES = [("PDF / images", "*.pdf *.jpg *.jpeg *.jpe *.jfif *.png *.tif *.tiff"),

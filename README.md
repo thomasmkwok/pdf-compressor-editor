@@ -1,4 +1,4 @@
-# PDF & Image Compressor
+# PDF Compressor & Editor
 
 A free Windows desktop app that makes PDFs and images smaller so they fit under
 an upload limit (e.g. "max 2 MB" on a job portal, a journal submission system or
@@ -20,7 +20,7 @@ is provided "as is", without any warranty (see sections 15–16 of the [LICENSE]
 
 ## Download and run
 
-1. Go to the [Releases](../../releases) page and download `FileCompressor.exe`.
+1. Go to the [Releases](../../releases) page and download `PDFCompressorEditor.exe`.
 2. Double-click it. That's it, there is nothing to install.
 
 > **Windows SmartScreen warning?** Because the app is new and not code-signed,
@@ -119,16 +119,16 @@ python compressor.py photo.jpg small.jpg 500000 --gray
 
 ```
 pip install -r requirements.txt pyinstaller
-pyinstaller --onefile --windowed --name FileCompressor gui.py
+pyinstaller --onefile --windowed --name PDFCompressorEditor gui.py
 ```
 
-The exe is written to `dist\FileCompressor.exe`.
+The exe is written to `dist\PDFCompressorEditor.exe`.
 
 ### Test the compressor in Docker (optional)
 
 ```
-docker build -t file-compress-dev .
-docker run --rm -v "%cd%:/data" file-compress-dev /data/in.pdf /data/out.pdf 500000
+docker build -t pdf-compressor-dev .
+docker run --rm -v "%cd%:/data" pdf-compressor-dev /data/in.pdf /data/out.pdf 500000
 ```
 
 ## How the compression works

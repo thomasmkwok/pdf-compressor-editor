@@ -11,7 +11,7 @@ from compressor import TYPE_NAMES, compress_to_size, detect_type
 from converter import ConvertTab
 from pdf_editor import EditorTab
 
-APP = "PDF & Image Compressor"
+APP = "PDF Compressor & Editor"
 UNITS = {"MB": 1024 * 1024, "KB": 1024}
 FILETYPES = [("PDF / JPEG / PNG / TIFF", "*.pdf *.jpg *.jpeg *.jpe *.jfif *.png *.tif *.tiff"),
              ("All files", "*.*")]
